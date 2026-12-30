@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mahendra Krishna Koneru, Software Engineer</title>
+  <meta name="description" content="Mahendra Krishna Koneru, software engineer in Atlanta. Data pipelines and backend APIs, built to hold up in production.">
+  <meta name="theme-color" content="#F5F5F7">
+  <link rel="canonical" href="https://mahendrak070.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mahendrak070.github.io/">
+  <meta property="og:title" content="Mahendra Krishna Koneru, Software Engineer">
+  <meta property="og:description" content="Data pipelines and backend APIs, built to hold up in production.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 0v32' stroke='%230071E3' stroke-width='4'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%230071E3'/%3E%3C/svg%3E">
+  <!-- Inter is only downloaded on devices without the Apple system font. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar">
+    <nav class="bar-inner" aria-label="Main">
+      <a class="bar-name" href="#top">Mahendra Krishna Koneru</a>
+      <ul>
+        <li><a href="#summary">Summary</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero wrap" id="top" aria-labelledby="name">
+      <img class="photo" src="photo.jpg" width="400" height="400" alt="Portrait of Mahendra Krishna Koneru">
+      <h1 id="name"><span>Mahendra </span><span>Krishna </span><span>Koneru</span></h1>
+      <p class="tagline">Data pipelines and backend APIs, built to hold up in production.</p>
+      <a class="pill" href="resume.pdf" download="Mahendra_Krishna_Koneru_Resume.pdf">Download resume</a>
+    </section>
+
+    <div class="pipeline wrap" id="pipeline">
+      <div class="line" aria-hidden="true"><div class="line-fill" id="line-fill"></div></div>
+
+      <!-- 1. Extract -->
+      <section class="stage" id="summary" aria-labelledby="h-summary">
+        <div class="stage-head">
+          <span class="node" aria-hidden="true">1</span>
+          <h2 id="h-summary">Extract <span class="sub">Professional summary</span></h2>
+        </div>
+        <div class="card summary">
+          <p class="lead">Software engineer in Atlanta with around 3 years of experience designing, building, integrating, testing and supporting enterprise applications in Java, Python and modern backend technologies.</p>
+          <ul class="facts">
+            <li><strong>Data workflows.</strong> Extraction, transformation, validation and reconciliation of retail inventory, point-of-sale and demand forecasting data.</li>
+            <li><strong>Backend.</strong> Core Java (8/11), and backend applications and microservices with Spring Boot, Spring Data JPA and Hibernate.</li>
+            <li><strong>Integration.</strong> Distributed enterprise applications connected through RESTful and SOAP web services, using JSON and XML.</li>
+            <li><strong>Databases.</strong> Complex queries, stored procedures, database design and query optimization across PostgreSQL, Oracle, MySQL and SQL Server.</li>
+            <li><strong>Production support.</strong> Tracing customer issues to root cause in Linux environments, explaining fixes to customers, and turning business requirements into technical solutions.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 2. Transform -->
+      <section class="stage" id="experience" aria-labelledby="h-experience">
+        <div class="stage-head">
+          <span class="node" aria-hidden="true">2</span>
+          <h2 id="h-experience">Transform <span class="sub">Experience</span></h2>
+          <p class="intro js-only">Scroll through the work and watch one messy record get cleaned along the way.</p>
+          <p class="source js-only">The record is a sales row from <a href="https://doi.org/10.24432/C5BW33">Online Retail</a> (Chen, 2015), a public UCI dataset under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. I added the messy formatting and the duplicate. It is not from my employers.</p>
+        </div>
+
+        <div class="story">
+          <!-- Scroll story -->
+          <figure class="record js-only" id="record" data-stage="0">
+            <p class="sr-only">Illustration: as you scroll, one messy record from a public retail dataset is received raw, flagged by quality checks, standardized, mapped to typed fields with its duplicate removed, and loaded.</p>
+            <div class="record-copy" aria-hidden="true"></div>
+            <div class="record-card" aria-hidden="true">
+              <div class="record-top">
+                <strong id="record-stage">Raw</strong>
+                <span>Public retail data</span>
+              </div>
+              <div class="record-steps"><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="record-rows" id="record-rows"></div>
+              <p class="record-note" id="record-note">Two copies arrive, both messy.</p>
+            </div>
+          </figure>
+
+          <div class="jobs">
+            <article class="card job">
+              <header>
+                <h3>Georgia State University</h3>
+                <p>Software Engineer, Atlanta, GA</p>
+                <p><time datetime="2024-12">Dec 2024</time> to present</p>
+              </header>
+              <section data-stage="0">
+                <h4>Research data ingestion platform</h4>
+                <ul>
+                  <li>Engineered the Student Research Data Ingestion Platform in Python and FastAPI, with daily processing that validates and stores research records from multiple data sources in PostgreSQL.</li>
+                  <li>Used Apache Kafka to stream incoming datasets asynchronously between the platform’s backend services.</li>
+                </ul>
+              </section>
+              <section data-stage="1">
+                <h4>ETL and data quality</h4>
+                <ul>
+                  <li>Built the platform’s Python ETL workflows to extract, transform and load structured datasets, with data quality checks that flag inconsistent records and error handling for failed loads.</li>
+                  <li>Designed PostgreSQL schemas and optimized SQL queries for ingestion, retrieval and reporting of research data.</li>
+                </ul>
+              </section>
+              <section data-stage="2">
+                <h4>APIs and services</h4>
+                <ul>
+                  <li>Integrated separate applications through JSON-based APIs, adding request validation, exception handling and standardized responses so errors are caught and reported consistently.</li>
+                  <li>Developed backend REST APIs in Python (FastAPI, Flask) and C# that connect enterprise applications with research data systems.</li>
+                  <li>Engineered Java and Spring Boot microservices for academic management systems, integrated through Spring Cloud and API Gateway, with OAuth2 and JWT authentication protecting the student and faculty portals.</li>
+                </ul>
+              </section>
+              <section data-stage="2">
+                <h4>Delivery and support</h4>
+                <ul>
+                  <li>Containerized applications with Docker and automated Jenkins CI/CD deployments to AWS.</li>
+                  <li>Troubleshot API failures and database issues to root cause using application logs and Postman.</li>
+                  <li>Gathered requirements from researchers and stakeholders, then designed and documented API integrations.</li>
+                </ul>
+              </section>
+            </article>
+
+            <article class="card job">
+              <header>
+                <h3>Blue Yonder</h3>
+                <p>Software Development Engineer, Hyderabad, India</p>
+                <p><time datetime="2023-03">Mar 2023</time> to <time datetime="2024-07">Jul 2024</time></p>
+              </header>
+              <section data-stage="3">
+                <h4>Retail data feeds</h4>
+                <ul>
+                  <li>Built and maintained Python and SQL pipelines for multiple retail data feeds, loading inventory and point-of-sale (POS) data used in demand forecasting.</li>
+                  <li>Defined source-to-target mappings for client data feeds, automated schema and data type checks on incoming files, and reconciled loaded data to resolve duplicate records.</li>
+                </ul>
+              </section>
+              <section data-stage="4">
+                <h4>Fixing a failing nightly feed</h4>
+                <ul>
+                  <li>Resolved recurring failures in a major retail client’s nightly inventory and POS feed by tracing an out-of-memory crash through Linux application logs to a sharp increase in the client’s file size.</li>
+                  <li>Refactored the ingestion script to process files in smaller chunks and optimized the Snowflake SQL MERGE, reducing memory usage and runtime so the feed finished before the morning forecasting cutoff.</li>
+                </ul>
+              </section>
+              <section data-stage="4">
+                <h4>Integrations and operations</h4>
+                <ul>
+                  <li>Built and tested Java and Python REST APIs and Azure Event Hub data flows for ERP, WMS and TMS integrations, including connecting a retail client’s ERP and WMS to downstream data processing.</li>
+                  <li>Monitored scheduled Linux batch jobs for 1–2 retail clients, traced production issues and failed file loads to root cause, and explained the problem and resolution to clients.</li>
+                  <li>Automated deployments with Terraform, GitHub Actions, Docker and Kubernetes.</li>
+                </ul>
+              </section>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Catalog -->
+      <section class="stage" id="skills" aria-labelledby="h-skills">
+        <div class="stage-head">
+          <span class="node" aria-hidden="true">3</span>
+          <h2 id="h-skills">Catalog <span class="sub">Skills</span></h2>
+        </div>
+
+        <div class="card">
+          <dl class="skills" id="skill-list">
+            <div><dt>Programming languages</dt><dd><ul><li>Java</li><li>Python</li><li>SQL</li><li>C#</li><li>Bash</li></ul></dd></div>
+            <div><dt>API development and integration</dt><dd><ul><li>REST APIs</li><li>SOAP</li><li>JSON</li><li>XML</li><li>OAuth2</li><li>JWT</li><li>Postman</li><li>Swagger UI</li></ul></dd></div>
+            <div><dt>Databases</dt><dd><ul><li>PostgreSQL</li><li>Oracle</li><li>SQL Server</li><li>MySQL</li><li>Snowflake</li></ul></dd></div>
+            <div><dt>Data engineering</dt><dd><ul><li>ETL</li><li>Data Mapping</li><li>Schema Validation</li><li>Data Reconciliation</li><li>Apache Kafka</li><li>Azure Event Hub</li></ul></dd></div>
+            <div><dt>Backend and architecture</dt><dd><ul><li>Spring Boot</li><li>Hibernate</li><li>JPA</li><li>FastAPI</li><li>Flask</li><li>Microservices</li><li>Distributed Systems</li></ul></dd></div>
+            <div><dt>Cloud and DevOps</dt><dd><ul><li>Linux</li><li>AWS</li><li>Azure</li><li>Docker</li><li>Kubernetes</li><li>Terraform</li><li>Jenkins</li><li>GitHub Actions</li><li>Git</li></ul></dd></div>
+            <div><dt>Production support</dt><dd><ul><li>Application Monitoring</li><li>Log Analysis</li><li>Root Cause Analysis</li><li>Debugging</li></ul></dd></div>
+          </dl>
+        </div>
+
+        <!-- Ask with SQL -->
+        <div class="card sql js-only">
+          <div class="sql-ask">
+            <h3>Ask with SQL</h3>
+            <p>Pick a question. The answer comes from my resume, and matching skills light up in the list above.</p>
+            <div class="presets" id="presets" role="group" aria-label="Preset queries"></div>
+            <pre tabindex="0" aria-label="SQL query"><code id="sql-code"></code></pre>
+          </div>
+          <div class="sql-result">
+            <p class="sql-count" id="sql-count" role="status"></p>
+            <table aria-label="Query result">
+              <thead id="sql-head"></thead>
+              <tbody id="sql-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Load -->
+      <section class="stage" id="education" aria-labelledby="h-education">
+        <div class="stage-head">
+          <span class="node" aria-hidden="true">4</span>
+          <h2 id="h-education">Load <span class="sub">Education</span></h2>
+        </div>
+        <div class="card degree">
+          <h3>M.S. Computer Science</h3>
+          <p>Georgia State University</p>
+        </div>
+      </section>
+
+      <section class="stage stage-last" id="contact" aria-labelledby="h-contact">
+        <div class="stage-head">
+          <span class="node node-small" aria-hidden="true"></span>
+          <h2 id="h-contact">Contact</h2>
+          <p class="intro">Email me, or find me on GitHub and LinkedIn.</p>
+          <div class="contact-links">
+            <a class="pill" href="mailto:mahendrakrishna070@gmail.com">mahendrakrishna070@gmail.com</a>
+            <a class="pill pill-quiet" href="https://github.com/mahendrak070">GitHub</a>
+            <a class="pill pill-quiet" href="https://www.linkedin.com/in/mahendra-krishna-koneru-761979220/">LinkedIn</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
